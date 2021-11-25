@@ -235,6 +235,8 @@ display_errors = On
 display_startup_errors = On
 ```
 
+ℹ️ &nbsp;This options are global and affects all PHP projects on the Web server.
+
 In case of connection errors, you should try if your host is in general able to connect to the desired PDU:
 
 ```
@@ -246,12 +248,3 @@ Example:
 ```
 snmpwalk -v3 -l authPriv -u SNMPuser -a MD5 -A vqbjkA8IS7c0kxWl -x DES -X THyWZDCprfMu0oJG 192.168.1.20 1.3.6.1.4.1.318.1.1.12.1.1
 ```
-
-ℹ️ &nbsp;This options are global and affects all PHP projects on the Web server.
-
-
-
----
-This project is not affiliated with <a href="https://www.apc.com/">APC by Schneider Electric</a>.<br>
-All mentioned trademarks are the property of their respective owners.
-
