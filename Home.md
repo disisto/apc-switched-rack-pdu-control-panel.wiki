@@ -2,6 +2,7 @@
 A PHP based Control Panel to control multiple APC Switched Rack PDUs via SNMPv3. A single panel to switch (on, off, restart) the attached devices between different states.
 
 <img src="https://github.com/disisto/apc-switched-rack-pdu-control-panel/raw/main/img/0_apc_pdu_control_panel.gif">
+
 (Dark/Light Mode based on User System Settings)
 
 ---
